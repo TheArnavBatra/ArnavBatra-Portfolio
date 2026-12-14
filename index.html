@@ -2,57 +2,45 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arnav Batra</title>
-<meta name="description" content="Arnav Batra — CS / Data Science / Economics, UW–Madison. Data Analyst, Nexus digital transformation program, Siemens Energy.">
-<link rel="icon" type="image/jpeg" href="icon.jpg">
+<meta name="description" content="Arnav Batra: Computer Science, Data Science and Economics at UW–Madison. Research on CLAUDE.md files, products like Runway and Swipewatch, and data work at Siemens Energy.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<noscript>
-  <style>
-    .reveal { opacity: 1 !important; transform: none !important; }
-    .nav-toggle { display: none !important; }
-    .topnav { display: flex !important; position: static !important; flex-wrap: wrap; }
-  </style>
-</noscript>
 </head>
 <body>
+<a class="skip" href="#education">Skip to content</a>
 
-<header class="topbar">
-  <div class="topbar-inner">
-    <a href="#top" class="logo">AB</a>
-    <nav class="topnav" aria-label="Sections" id="topnav">
+<header class="bar">
+  <div class="wrap bar-inner">
+    <a href="#top" class="wordmark">Arnav Batra</a>
+    <nav class="nav" aria-label="Sections">
       <a href="#education">Education</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#leadership">Leadership</a>
       <a href="#skills">Skills</a>
+      <a href="ArnavBatra_Resume.pdf" class="nav-resume" target="_blank" rel="noopener">Resume</a>
     </nav>
-    <a href="ArnavBatra_Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost btn-small">Resume</a>
-    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="topnav" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="hero-glow" aria-hidden="true"></div>
-    <div class="hero-inner reveal">
-      <div class="hero-grid">
-        <div class="hero-text">
-          <h1 class="hero-name">Arnav Batra</h1>
-          <p class="hero-sub">
-            I'm Arnav, a senior at UW–Madison, triple majoring in Computer Science, Data
-            Science, and Economics and interning at Siemens Energy as a Data Analyst. I build
-            data-driven tools and applications across a range of domains, and I'm working
-            towards a career in data and software.
-          </p>
-          <div class="hero-actions">
-            <a href="mailto:Batra7@wisc.edu" class="btn btn-primary">Get in touch</a>
+  <!-- HERO + AGENT -->
+  <section class="hero wrap" aria-labelledby="hero-name">
+    <div class="hero-main">
+      <p class="eyebrow">// UW–Madison '27</p>
+      <h1 class="hero-name" id="hero-name"><span>Arnav</span> <span>Batra</span></h1>
+      <p class="hero-bio">I'm Arnav, a senior at UW–Madison triple-majoring in Computer Science, Data Science, and Economics. I build and ship data-driven products — previously a data analyst intern at Siemens Energy.</p>
+
+      <div class="hero-actions">
+            <a href="mailto:batra7@wisc.edu" class="btn btn-primary" id="contactBtn">Get in touch</a>
             <a href="ArnavBatra_Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost">View Resume</a>
             <a href="https://github.com/TheArnavBatra" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.74.5 12.02c0 5.02 3.26 9.28 7.78 10.78.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.16.69-3.83-1.34-3.83-1.34-.52-1.31-1.26-1.66-1.26-1.66-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.66 1.23 3.31.94.1-.73.39-1.23.71-1.51-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.16a10.9 10.9 0 0 1 5.74 0c2.19-1.47 3.15-1.16 3.15-1.16.62 1.58.23 2.75.11 3.04.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.31-5.18 5.59.41.35.77 1.04.77 2.1 0 1.52-.01 2.74-.01 3.11 0 .3.2.66.78.55A10.97 10.97 0 0 0 23.5 12.02C23.5 5.74 18.27.5 12 .5Z"/></svg>
@@ -61,325 +49,296 @@
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.27 2.38 4.27 5.47v6.27ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg>
             </a>
           </div>
+      <p class="contact-note" id="contactNote" role="status" aria-live="polite"></p>
+
+      <div class="agent" id="agent">
+        <div class="agent-head">
+          <p class="eyebrow" id="agent-label">// Ask me anything</p>
+          <button type="button" class="agent-reset" id="chatReset" hidden>New conversation</button>
         </div>
-        <div class="hero-photo">
-          <img src="photo.jpg" alt="Arnav Batra">
+        <div class="thread" id="chatLog" role="log" aria-live="polite" aria-labelledby="agent-label" hidden></div>
+        <form class="composer" id="chatForm">
+          <span class="composer-mark" aria-hidden="true">&gt;</span>
+          <textarea id="chatInput" rows="1" placeholder="Ask about my work" aria-label="Ask my agent a question" autocomplete="off"></textarea>
+          <button class="composer-send" id="chatSend" type="submit" aria-label="Send question">Send</button>
+        </form>
+        <div class="agent-foot">
+          <div class="chips" id="chatSuggest" aria-label="Suggested questions">
+            <button type="button" data-chip>What have you shipped?</button>
+            <button type="button" data-chip>Tell me about the CLAUDE.md study</button>
+            <button type="button" data-chip>Why should we hire you?</button>
+            <button type="button" data-chip>How does this agent work?</button>
+          </div>
+          <p class="agent-note"><span id="chatCount" hidden></span><span class="agent-hint">An AI agent answering from notes I wrote. <a href="#how">How it works</a></span></p>
         </div>
       </div>
+
     </div>
+
+    <figure class="hero-photo">
+      <img src="photo.jpg" alt="Arnav Batra" width="600" height="800" fetchpriority="high">
+    </figure>
   </section>
 
-  <!-- EDUCATION -->
-  <section class="section" id="education">
-    <div class="section-inner reveal">
-      <p class="section-label">Education</p>
-      <div class="edu-card">
+  <!-- 01 EDUCATION -->
+  <section class="section wrap" id="education" aria-labelledby="h-education">
+    <header class="section-head">
+      <span class="section-num">01</span>
+      <h2 id="h-education">Education</h2>
+    </header>
+    <div class="section-body">
+      <article class="item edu">
         <a href="https://www.wisc.edu" target="_blank" rel="noopener" class="edu-crest" aria-label="University of Wisconsin–Madison website">
-          <img src="Wiscon.jpg" alt="">
+          <img src="Wiscon.jpg" alt="" width="56" height="56">
         </a>
-        <div class="edu-content">
-          <h2 class="section-title">University of Wisconsin–Madison</h2>
-          <div class="edu-stripe" aria-hidden="true"></div>
-          <p class="edu-line">Computer Science, Data Science, and Economics (Mathematical Emphasis)</p>
-          <p class="entry-meta">
-            2023 – 2027 <span class="badge">Class of 2027</span>
-          </p>
+        <div class="edu-text">
+          <div class="item-head">
+            <h3><a href="https://www.wisc.edu" target="_blank" rel="noopener">University of Wisconsin–Madison</a></h3>
+            <span class="meta">Aug 2023 – May 2027</span>
+          </div>
+          <p class="item-sub">B.S. Computer Science, Data Science, and Economics (Mathematical Emphasis)</p>
+          <p class="item-note">Dean's List Fall 2023, Spring 2024, Spring 2025 · Economics Chair's List Fall 2025</p>
         </div>
-      </div>
+      </article>
 
-      <div class="edu-branch-trunk" aria-hidden="true"></div>
-      <div class="edu-courses">
-        <details class="edu-course">
-          <summary>Introduction to Artificial Intelligence <span class="edu-course-code">COMP SCI 540</span></summary>
-          <p>Covers search algorithms, knowledge representation, machine learning fundamentals, and neural networks.</p>
-        </details>
-        <details class="edu-course">
-          <summary>Matrix Methods in Machine Learning <span class="edu-course-code">COMP SCI 532</span></summary>
-          <p>Linear algebra foundations for ML, matrix decompositions, optimization, and dimensionality reduction techniques.</p>
-        </details>
-        <details class="edu-course">
-          <summary>Introduction to Algorithms <span class="edu-course-code">COMP SCI 577</span></summary>
-          <p>Algorithm design and analysis, covering graph algorithms, dynamic programming, and computational complexity.</p>
-        </details>
-        <details class="edu-course">
-          <summary>Database Management Systems <span class="edu-course-code">COMP SCI 564</span></summary>
-          <p>Relational database design, SQL, query optimization, and transaction processing.</p>
-        </details>
-        <details class="edu-course">
-          <summary>Introductory Econometrics <span class="edu-course-code">ECON 410</span></summary>
-          <p>Statistical methods for economic analysis, regression models, hypothesis testing, and causal inference.</p>
-        </details>
-        <details class="edu-course">
-          <summary>Fundamentals of Data Analytics for Economics <span class="edu-course-code">ECON 570</span></summary>
-          <p>Applied data analytics techniques for economic research and decision-making.</p>
-        </details>
-      </div>
-
-      <h3 class="edu-subhead">Beyond the Classroom...</h3>
-      <div class="timeline">
-
-        <article class="entry">
-          <div class="entry-marker" aria-hidden="true"></div>
-          <div class="entry-content">
-            <div class="entry-head">
-              <h3>AI Club at UW–Madison</h3>
-            </div>
-            <div class="entry-role-head">
-              <h4>Communications Manager</h4>
-            </div>
-            <ul>
-              <li>Contributed to the growth and outreach of AI Club @ UW–Madison, a student organization dedicated to advancing AI education and innovation.</li>
-              <li>Led communications initiatives to promote events, workshops, and AI-focused projects across domains such as machine learning, NLP, and computer vision.</li>
-              <li>Worked with internal teams to increase student engagement and expand the club's reach across campus.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-marker" aria-hidden="true"></div>
-          <div class="entry-content">
-            <div class="entry-head">
-              <h3>UW Archery Competitive Team</h3>
-            </div>
-            <ul>
-              <li>Won a gold medal in Spring 2024 at La Crosse during the Wisconsin Archery Alliance States</li>
-              <li>Competed in an inter-collegiate archery match against UW–Stevens Point, representing UW–Madison</li>
-            </ul>
-          </div>
-        </article>
-
-      </div>
+      <a class="sub link-row" href="coursework.html">
+        <span class="link-row-text">
+          <span class="link-row-title">Coursework</span>
+          <span class="link-row-sub">See the courses I've taken at UW–Madison</span>
+        </span>
+        <span class="link-row-chev" aria-hidden="true"></span>
+      </a>
     </div>
   </section>
 
-  <!-- EXPERIENCE -->
-  <section class="section" id="experience">
-    <div class="section-inner reveal">
-      <p class="section-label">Experience</p>
-      <h2 class="section-title">Where I've worked</h2>
-
-      <div class="timeline">
-
-        <article class="entry entry-current">
-          <div class="entry-marker" aria-hidden="true"></div>
-          <div class="entry-content">
-            <div class="entry-head">
-              <a href="https://www.siemens-energy.com" target="_blank" rel="noopener" class="entry-logo">
-                <img src="SE-Logo.png" alt="Siemens Energy logo">
-              </a>
-              <h3>Siemens Energy</h3>
-              <span class="badge">Current</span>
-            </div>
-            <div class="entry-roles">
-              <div class="entry-role">
-                <div class="entry-role-head">
-                  <h4>Data Analyst Intern</h4>
-                  <span class="entry-meta">May 2026 – Present</span>
-                </div>
-                <ul>
-                  <li>Documented and mapped technical integrations across SAP S/4HANA, Teamcenter PLM, and MES systems to support a digital transformation program</li>
-                  <li>Built structured data assets and developed low-code applications in Mendix to support cross-functional decision-making</li>
-                  <li>Created Tableau dashboards to visualize transformer data and streamline equipment and resource planning</li>
-                </ul>
-              </div>
-              <div class="entry-role">
-                <div class="entry-role-head">
-                  <h4>Information Technology Intern</h4>
-                  <span class="entry-meta">Jun 2025 – May 2026</span>
-                </div>
-                <ul>
-                  <li>Built Power BI dashboards analyzing 15K+ IT tickets, cutting manual reporting effort by 60%+</li>
-                  <li>Automated asset-recovery workflows with Power Automate, tracking 2,000+ non-compliant devices and saving an estimated $100K</li>
-                  <li>Built internal training websites on SharePoint to support onboarding and team documentation</li>
-                </ul>
-              </div>
-            </div>
+  <!-- 02 EXPERIENCE -->
+  <section class="section wrap" id="experience" aria-labelledby="h-experience">
+    <header class="section-head">
+      <span class="section-num">02</span>
+      <h2 id="h-experience">Where I've worked</h2>
+    </header>
+    <div class="section-body">
+      <article class="item">
+        <div class="item-head">
+          <h3><a href="https://www.siemens-energy.com" target="_blank" rel="noopener">Siemens Energy</a></h3>
+          <span class="meta">Jun 2025 – Aug 2026</span>
+        </div>
+        <p class="item-sub rebrand">Now <a href="https://www.omterra.com/global/en/home.html" target="_blank" rel="noopener">Omterra</a></p>
+        <div class="role">
+          <div class="role-head">
+            <h4>Data Analyst Intern</h4>
+            <span class="meta">May – Aug 2026 · Charlotte, NC</span>
           </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-marker" aria-hidden="true"></div>
-          <div class="entry-content">
-            <div class="entry-head">
-              <a href="https://www.infoaxon.com" target="_blank" rel="noopener" class="entry-logo">
-                <img src="infoaxon-logo.png" alt="InfoAxon Technologies logo">
-              </a>
-              <h3>InfoAxon Technologies</h3>
-            </div>
-            <div class="entry-role-head">
-              <h4>Python Student Intern</h4>
-              <span class="entry-meta">Jul 2022</span>
-            </div>
-            <ul>
-              <li>Developed a Python program to automate Instagram/Facebook posts using Meta for Developers API</li>
-              <li>Integrated scheduling, authentication, and content-management workflows for social media automation</li>
-              <li>Enabled multiple users to upload and manage content on the same page</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-marker" aria-hidden="true"></div>
-          <div class="entry-content">
-            <div class="entry-head">
-              <a href="https://www.motorolasolutions.com" target="_blank" rel="noopener" class="entry-logo">
-                <img src="moto-logo.png" alt="Motorola Solutions logo">
-              </a>
-              <h3>Motorola Solutions</h3>
-            </div>
-            <div class="entry-role-head">
-              <h4>Engineering Intern</h4>
-              <span class="entry-meta">Jun 2022</span>
-            </div>
-            <ul>
-              <li>Underwent training on wireless systems (TETRA &amp; APCO) and Long-Term Evolution (LTE) based technology</li>
-              <li>Installed and configured central system software, including MSO and CAD, as part of field training</li>
-              <li>Visited the DMRC Operations Control Center and underground stations to study RF coverage</li>
-            </ul>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="section" id="projects">
-    <div class="section-inner reveal">
-      <p class="section-label">Projects</p>
-      <h2 class="section-title">What I've built</h2>
-
-      <div class="project-cards">
-        <article class="project-card project-card-wide">
-          <div class="project-card-head">
-            <span class="entry-logo">
-              <img src="icon-192.png" alt="NutriLens logo">
-            </span>
-            <h3>NutriLens</h3>
-          </div>
-          <div class="project-card-grid">
-            <div>
-              <h4>Problem</h4>
-              <p>Manually logging every food item is tedious enough that most people abandon nutrition trackers within a few days — the friction is in the data entry, not the tracking itself.</p>
-            </div>
-            <div>
-              <h4>Build</h4>
-              <p>A Progressive Web App that cuts logging down to a barcode scan or a photo of a nutrition label. Barcode scans pull from Open Food Facts and USDA FoodData Central; for unscannable products, a vision LLM (Groq's Llama 4 Scout) reads a photographed label and converts the values into structured per-100g data automatically. Tracks macros, micronutrients, and daily goals, and installs like a native app via service worker caching.</p>
-            </div>
-            <div>
-              <h4>Outcome</h4>
-              <p>Turned food logging into a single scan or photo instead of manual search-and-entry.</p>
-            </div>
-          </div>
-          <div class="project-links">
-            <a href="https://thearnavbatra.github.io/NutriLens/" target="_blank" rel="noopener">Live demo</a>
-            <a href="https://github.com/TheArnavBatra/NutriLens" target="_blank" rel="noopener">GitHub</a>
-          </div>
-          <p class="stack-line">JavaScript · HTML/CSS · USDA FoodData Central API · Open Food Facts API · Groq Vision API · Service Worker/PWA · GitHub Pages</p>
-        </article>
-
-        <article class="project-card project-card-wide">
-          <div class="project-card-head">
-            <span class="entry-logo">
-              <img src="amgmn-logo.png" alt="">
-            </span>
-            <h3>Asset Management Automation - Siemens Energy</h3>
-          </div>
-          <div class="project-card-grid">
-            <div>
-              <h4>Problem</h4>
-              <p>Off-boarded employees routinely kept company devices past their return window, with no systematic way to track or follow up at scale.</p>
-            </div>
-            <div>
-              <h4>Build</h4>
-              <p>Designed and built an automated reminder workflow in Power Automate, paired with custom HTML/CSS email templates, to flag and follow up on outstanding devices.</p>
-            </div>
-            <div>
-              <h4>Outcome</h4>
-              <p>Tracked 2,000+ non-compliant devices through the workflow, with an estimated ~$100K in savings from recovered and avoided device loss.</p>
-            </div>
-          </div>
-          <p class="stack-line">Power Automate · HTML/CSS · Excel</p>
-        </article>
-
-        <article class="project-card project-card-wide">
-          <div class="project-card-head">
-            <span class="entry-logo">
-              <img src="it-ticket-icon.svg" alt="">
-            </span>
-            <h3>IT Ticket Data Visualization - Siemens Energy</h3>
-          </div>
-          <div class="project-card-grid">
-            <div>
-              <h4>Problem</h4>
-              <p>IT leadership had no easy way to see resolution-time trends across tickets, and weekly/monthly reporting was compiled by hand.</p>
-            </div>
-            <div>
-              <h4>Build</h4>
-              <p>Developed interactive Power BI dashboards analyzing 15K+ IT tickets, with automated weekly and monthly reporting for leadership.</p>
-            </div>
-            <div>
-              <h4>Outcome</h4>
-              <p>Cut manual reporting effort by 60%+, improved SLA compliance, and accelerated ticket resolution.</p>
-            </div>
-          </div>
-          <p class="stack-line">Power BI · Excel</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section class="section" id="skills">
-    <div class="section-inner reveal">
-      <p class="section-label">Skills</p>
-      <h2 class="section-title">Toolkit</h2>
-      <div class="skills-grid">
-        <div class="skill-group">
-          <h4>Languages</h4>
-          <ul class="skill-list">
-            <li>Python</li>
-            <li>Java</li>
-            <li>JavaScript</li>
-            <li>HTML/CSS</li>
-            <li>C</li>
-            <li>R</li>
-            <li>Stata</li>
+          <p class="role-sub">Grid Technologies</p>
+          <ul class="bullets">
+            <li>Queried transformer manufacturing data from Snowflake using SQL and built Tableau dashboards, including a CPT production slot-availability analysis, to support equipment and resource planning</li>
+            <li>Wrote a 19-section, ~7,500-word knowledge base for a transformer-winding AI agent, grounded in factory training material and gap-checked against the source documents</li>
+            <li>Documented and validated 34 integration points across SAP S/4HANA, Teamcenter PLM, and MES for a company-wide digital transformation program</li>
+            <li>Ran an equipment procurement analysis for MES shop-floor stations across three vendors with High, Mid, and Low budget tiers, and built low-code Mendix applications to support cross-functional decision-making</li>
           </ul>
         </div>
-        <div class="skill-group">
-          <h4>Tools &amp; Platforms</h4>
-          <ul class="skill-list">
-            <li>Git</li>
-            <li>Bash</li>
-            <li>Power BI</li>
-            <li>Excel</li>
-            <li>SharePoint</li>
-            <li>Power Automate</li>
-            <li>Tableau</li>
-            <li>Mendix</li>
+        <div class="role">
+          <div class="role-head">
+            <h4>Information Technology Intern</h4>
+            <span class="meta">Jun 2025 – May 2026 · Orlando, FL</span>
+          </div>
+          <p class="role-sub">Technical User Support</p>
+          <ul class="bullets">
+            <li>Built Power BI dashboards analyzing 15,000+ IT support tickets for resolution-time and SLA trends, cutting manual reporting effort by over 60%</li>
+            <li>Automated the asset-recovery workflow with Power Automate and custom HTML/CSS email templates, tracking 2,000+ non-compliant devices held by off-boarded employees and saving an estimated $100K</li>
+            <li>Automated the NA I&amp;B Council SteerCo fund-request process with Power Automate and Excel Office Scripts; built SharePoint onboarding sites and Python scripts to speed up routine team tasks</li>
           </ul>
         </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 03 PROJECTS -->
+  <section class="section wrap" id="projects" aria-labelledby="h-projects">
+    <header class="section-head">
+      <span class="section-num">03</span>
+      <h2 id="h-projects">What I've built</h2>
+    </header>
+    <div class="section-body">
+      <ol class="featured">
+        <li class="feature">
+          <span class="feature-rank">01</span>
+          <div>
+            <h3>Runway</h3>
+            <p>An AI study planner. In progress.</p>
+            <ul class="tags"><li>AI</li><li>In progress</li></ul>
+          </div>
+        </li>
+        <li class="feature">
+          <span class="feature-rank">02</span>
+          <div>
+            <h3>Swipewatch</h3>
+            <p>Movie discovery that pulls candidates from TMDB and re-ranks them with Gemini. Live on Vercel.</p>
+            <ul class="tags"><li>TMDB API</li><li>Gemini</li><li>Vercel</li></ul>
+          </div>
+        </li>
+      </ol>
+
+      <div class="sub">
+        <h3 class="sub-title">Also built</h3>
+        <ul class="minor">
+          <li>
+            <h4>NutriLens</h4>
+            <p>PWA that logs nutrition from a barcode or a photo of the label, read by a vision LLM.</p>
+            <ul class="tags"><li>JavaScript</li><li>PWA</li><li>Groq vision</li></ul>
+            <p class="links"><a href="https://thearnavbatra.github.io/NutriLens/" target="_blank" rel="noopener">Live</a> <a href="https://github.com/TheArnavBatra/NutriLens" target="_blank" rel="noopener">Code</a></p>
+          </li>
+          <li>
+            <h4>Gesture Recognition Presenter</h4>
+            <p>Control a presentation with hand gestures. I was web lead.</p>
+            <ul class="tags"><li>MediaPipe</li><li>PyTorch</li></ul>
+          </li>
+          <li>
+            <h4>CineVerse</h4>
+            <p>Movie database covering 45,000+ films.</p>
+            <ul class="tags"><li>Flask</li><li>MySQL</li></ul>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
 
+  <!-- 04 RESEARCH -->
+  <section class="section wrap" id="research" aria-labelledby="h-research">
+    <header class="section-head">
+      <span class="section-num">04</span>
+      <h2 id="h-research">Research</h2>
+    </header>
+    <div class="section-body">
+      <article class="item">
+        <div class="item-head">
+          <h3>CLAUDE.md study: what developers tell their AI agents</h3>
+          <span class="meta">Oct – Nov 2026</span>
+        </div>
+        <p class="item-sub">Independent research · Mentor: Prof. Kaiser Pister</p>
+        <ul class="bullets">
+          <li>Solo empirical study of 1,126 CLAUDE.md files, the instructions developers write for AI coding agents, collected from public GitHub repositories with stratified code-search sampling</li>
+          <li>Classified the files into instruction themes with a rule-based keyword classifier, joined them with repository metadata, and ran regression analyses on the combined dataset</li>
+        </ul>
+        <p class="read-link"><a href="/research/claude-md-study">Read the study →</a></p>
+        <ul class="tags"><li>Python</li><li>GitHub API</li><li>Regression</li></ul>
+      </article>
 
+      <article class="item">
+        <div class="item-head">
+          <h3>SPAN Lab, UW–Madison</h3>
+          <span class="meta">Sep 2026 – Present</span>
+        </div>
+        <p class="item-sub">Undergraduate Research Assistant · PI: Prof. G. Nike Gnanateja</p>
+        <ul class="bullets">
+          <li>Building Tone Training, a React Native app for learning Mandarin tones, with a Perception mode (identifying tones in native-speaker recordings) and a Production mode (recording your own speech and getting feedback)</li>
+          <li>Integrated machine-learning speech models that score participants' recorded pronunciation on a 12-item stimulus set (4 tones × 3 syllables); both modes are complete and Production training is in user testing</li>
+          <li>Designed the experiment setup: audio output test, participant ID entry, a Minimal/Full feedback toggle, and separate training and generalization stimulus sets</li>
+        </ul>
+        <ul class="tags"><li>React Native</li><li>Speech models</li><li>Language learning</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- 05 LEADERSHIP -->
+  <section class="section wrap" id="leadership" aria-labelledby="h-leadership">
+    <header class="section-head">
+      <span class="section-num">05</span>
+      <h2 id="h-leadership">Leadership</h2>
+    </header>
+    <div class="section-body">
+      <article class="item">
+        <div class="item-head">
+          <h3 class="org"><img src="aiclub-logo.png" alt="" class="org-logo" width="44" height="44">AI Club @ UW–Madison</h3>
+          <span class="meta">Jan 2026 – Present · Madison, WI</span>
+        </div>
+        <div class="role">
+          <div class="role-head">
+            <h4>Head of Industry &amp; Campus Outreach</h4>
+            <span class="meta">Aug 2026 – Present</span>
+          </div>
+          <ul class="bullets">
+            <li>Lead the club's partnerships with AI companies and campus organizations, acting as the main contact for sponsors and collaborators</li>
+            <li>Vet incoming partnership offers, including API credits, event sponsorship and joint workshops, by checking each company's credibility and comparing it with competitors before recommending a deal to the board</li>
+          </ul>
+        </div>
+        <div class="role">
+          <div class="role-head">
+            <h4>Communications Manager</h4>
+            <span class="meta">Jan – Aug 2026</span>
+          </div>
+          <ul class="bullets">
+            <li>Helped redesign the club's leadership structure, creating three new roles to divide the work as the club grew</li>
+            <li>Built a target list of 10+ AI companies, including Anthropic, Databricks, Snowflake and Salesforce, and pitched each one on speaker events and sponsorship</li>
+            <li>Ran promotion for the club's events and workshops on machine learning, NLP and computer vision</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 06 SKILLS -->
+  <section class="section wrap" id="skills" aria-labelledby="h-skills">
+    <header class="section-head">
+      <span class="section-num">06</span>
+      <h2 id="h-skills">Toolkit</h2>
+    </header>
+    <div class="section-body">
+      <!-- TODO(Arnav): replace with your honest "comfortable with / learning" split. -->
+      <dl class="toolkit">
+        <div><dt>Languages</dt><dd>Python, SQL, JavaScript, Java, C, R, Stata</dd></div>
+        <div><dt>Data</dt><dd>Snowflake, Tableau, Power BI, Excel</dd></div>
+        <div><dt>Building</dt><dd>React Native, Flask, MySQL, PyTorch, MediaPipe, Git, Vercel</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 07 HOW THIS SITE WORKS -->
+  <section class="section wrap" id="how" aria-labelledby="h-how">
+    <header class="section-head">
+      <span class="section-num">07</span>
+      <h2 id="h-how">How this site works</h2>
+    </header>
+    <div class="section-body">
+      <ol class="flow" aria-label="Request flow">
+        <li><span class="flow-k">You</span><span class="flow-v">ask a question</span></li>
+        <li><span class="flow-k">/api/chat</span><span class="flow-v">checks length and rate limits</span></li>
+        <li><span class="flow-k">Claude Haiku</span><span class="flow-v">reads my notes from a cached prompt</span></li>
+        <li><span class="flow-k">Reply</span><span class="flow-v">streams back word by word</span></li>
+      </ol>
+      <div class="how-grid">
+        <div>
+          <h3>No RAG, no database</h3>
+          <p>I wrote five markdown files about myself. Every request loads all of them into the model's context. At this size, retrieval would add moving parts and lose context for nothing.</p>
+        </div>
+        <div>
+          <h3>Fractions of a cent</h3>
+          <p>The notes are cached after the first request, so each question only pays full price for a few dozen new tokens. A message costs well under a tenth of a cent.</p>
+        </div>
+        <div>
+          <h3>Guardrails</h3>
+          <p>It only talks about me, says so when it doesn't know, won't share personal details, and ignores attempts to rewrite its instructions. Replies are signed so earlier turns can't be faked.</p>
+        </div>
+      </div>
+      <p class="how-link"><a href="https://github.com/Arnav165/ArnavBatra-Portfolio" target="_blank" rel="noopener">Read the code on GitHub</a></p>
+    </div>
+  </section>
 </main>
 
-<!-- CONTACT / FOOTER -->
-<footer class="footer" id="contact">
-  <div class="footer-inner">
-    <h2 class="footer-title">Let's talk</h2>
-    <p class="footer-sub">Open to data, analytics, and software roles — reach out any time.</p>
-    <div class="footer-links">
-      <a href="mailto:Batra7@wisc.edu" class="btn btn-primary">Batra7@wisc.edu</a>
-      <a href="https://www.linkedin.com/in/batraarnav" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
-    </div>
-    <p class="footer-end">© <span id="year"></span> Arnav Batra</p>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p class="footer-line">Email is the fastest way to reach me.</p>
+    <ul class="footer-links">
+      <li><a href="mailto:batra7@wisc.edu">batra7@wisc.edu</a></li>
+      <li><a href="https://github.com/TheArnavBatra" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/batraarnav" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="ArnavBatra_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+    </ul>
+    <p class="footer-end">© <span id="year">2026</span> Arnav Batra</p>
   </div>
 </footer>
 
 <script src="script.js"></script>
+<script src="chat.js"></script>
 </body>
 </html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What Developers Tell Their AI Agents: Inside 1,126 CLAUDE.md Files · Arnav Batra</title>
+<meta name="description" content="Developers have started writing documents for a new kind of reader: the AI coding agent. A study of 1,126 CLAUDE.md files from public GitHub repos.">
+<meta name="author" content="Arnav Batra">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="canonical" href="https://arnavbatra.com/research/claude-md-study">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Arnav Batra">
+<meta property="og:title" content="What Developers Tell Their AI Agents: Inside 1,126 CLAUDE.md Files">
+<meta property="og:description" content="Developers have started writing documents for a new kind of reader: the AI coding agent. A CLAUDE.md (or its tool-neutral cousin, AGENTS.md) sits at the root of a repository, and the agent reads it at the start of every session. It is the closest thing we have to a written job briefing for software that writes software.">
+<meta property="og:url" content="https://arnavbatra.com/research/claude-md-study">
+<meta property="og:image" content="https://arnavbatra.com/research/claude-md-study/fig-themes.png">
+<meta property="og:image:alt" content="Bar chart: what people write sections about in CLAUDE.md files">
+<meta property="article:author" content="Arnav Batra">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Developers Tell Their AI Agents: Inside 1,126 CLAUDE.md Files">
+<meta name="twitter:description" content="Developers have started writing documents for a new kind of reader: the AI coding agent. A study of 1,126 CLAUDE.md files.">
+<meta name="twitter:image" content="https://arnavbatra.com/research/claude-md-study/fig-themes.png">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#article">Skip to article</a>
+<header class="bar">
+  <div class="wrap bar-inner">
+    <a href="/" class="wordmark">Arnav Batra</a>
+  </div>
+</header>
+
+<main id="article" class="article wrap">
+  <header class="article-head">
+    <a class="back from-site" href="/#research" hidden>Back to Research</a>
+    <p class="article-kicker">Research</p>
+    <h1 class="article-title">What Developers Tell Their AI Agents: Inside 1,126 CLAUDE.md Files</h1>
+    <p class="byline"><strong>Arnav Batra</strong>, University of Wisconsin–Madison</p>
+    <p class="byline">Research conducted under the supervision of <strong>Prof. Kaiser Pister</strong>, University of Wisconsin–Madison</p>
+    <p class="article-meta"><time datetime="2026-10">October – November 2026</time></p>
+  </header>
+
+  <div class="prose">
+    <h2>The big idea</h2>
+    <p>Developers have started writing documents for a new kind of reader: the AI coding agent. A CLAUDE.md (or its tool-neutral cousin, AGENTS.md) sits at the root of a repository, and the agent reads it at the start of every session. It is the closest thing we have to a written job briefing for software that writes software.</p>
+    <p>I collected 1,126 of these files from public GitHub repos and measured what is inside them. The short version:</p>
+    <p class="thesis"><strong>A CLAUDE.md is an onboarding note with a list of warnings attached.</strong> It tells the agent what the project is, how to run it and how it is built, and then spends more words telling it what <em>not</em> to do than what to do.</p>
+
+    <aside class="findings" aria-labelledby="findings-label">
+      <p class="findings-label" id="findings-label">Four findings stand behind that sentence:</p>
+      <ol>
+        <li><strong>They are short, organised notes, not code.</strong> The typical file is about 600 words, a page or two, written as headings and bullet points. Only 6% of the lines in a typical file are code.</li>
+        <li><strong>They cover four things above all:</strong> how the code is laid out, how to build and run it, the code style, and the rules. Each of the four shows up in roughly half of all hand-written files.</li>
+        <li><strong>"Don't" beats "do", about 2 to 1.</strong> 74% of files contain a prohibition. Across the corpus there are 2.3 "never / don't" lines for every "always / must" line. The most common ones: don't add things nobody asked for, don't commit secrets, don't edit generated files, and don't make things up.</li>
+        <li><strong>One file in five starts from a template.</strong> Files generated with Claude Code's /init command look alike. Hand-written files carry noticeably more rules.</li>
+      </ol>
+    </aside>
+
+    <p>This is a description of what people <em>do</em>, not a guide to what <em>works</em>. I didn't measure whether any of these files make an agent better. That's a different study. But it is a first look at a practice that is spreading fast and that, until now, nobody had counted.</p>
+
+    <h2>What these files are</h2>
+    <p>When you open Claude Code in a repository, it looks for a CLAUDE.md at the root and reads it before doing anything else. Other agents (Codex, Cursor, Copilot, Gemini and more) read AGENTS.md, a shared format meant to work for any tool. Many repositories have one, the other, or both. Some keep a CLAUDE.md whose only job is to say "go read AGENTS.md".</p>
+    <p>Claude Code can write a starter file for you with the /init command. That matters later, because a starter file is the tool's idea of what should be in one, not the developer's.</p>
+
+    <h2>How I collected them</h2>
+    <p>GitHub's code search only shows the first 1,000 results of any query, so I split the search into 23 slices by file size and sampled from each slice in proportion to how many files it really contains. That way, short and long files appear in the sample as often as they do on GitHub.</p>
+    <p>Each repository counts once, with one text:</p>
+    <ul>
+      <li><strong>CLAUDE.md comes first.</strong> If a repo has one with real content, that's what I analyse.</li>
+      <li><strong>Pointers are followed.</strong> If the CLAUDE.md just points to AGENTS.md, I analyse the AGENTS.md instead (8% of repos). If it imports AGENTS.md and adds its own content, I analyse both together.</li>
+      <li><strong>Otherwise AGENTS.md.</strong> One repo in three has only an AGENTS.md.</li>
+    </ul>
+    <p>I removed accidentally committed secrets, files under 100 characters, non-English files and duplicates. That left <strong>1,126 repositories</strong>. Every rule and every count is documented in the <a href="https://github.com/TheArnavBatra/claude-md-study" target="_blank" rel="noopener">project repository</a>.</p>
+    <p>Most of these repositories are <strong>small and young</strong>. The median repo has zero stars, 90% have fewer than ten, and three quarters were created in the year before I collected them. This is what everyday developers write, not what famous open-source projects write.</p>
+
+    <h2>They're short, organised notes</h2>
+    <figure class="chart">
+      <img src="/research/claude-md-study/fig-length.png" width="1382" height="830" loading="lazy" alt="Histogram titled 'How long are the files?': words per file on a log scale, for text from CLAUDE.md (median 647) and AGENTS.md (median 525).">
+    </figure>
+    <p>The typical file is <strong>614 words</strong>, about one to two printed pages. The spread is wide. One in five files is under 250 words, one in seven is over 2,000, and the longest runs to about 38,000 words, a small book.</p>
+    <figure class="chart">
+      <img src="/research/claude-md-study/fig-structure.png" width="1999" height="631" loading="lazy" alt="Three histograms titled 'Mostly structured prose: many headings, little code': headings per file (median 8), fenced code blocks per file (median 1), share of lines that are code (median 6%).">
+    </figure>
+    <p>These files are built like notes, not like code. The typical file has <strong>8 headings</strong> and about 40% of its lines are bullet points. Almost none (1.5%) skip headings entirely.</p>
+    <p>The code is the surprise. <strong>42% of files have no code block at all</strong>, which at first looks like developers don't bother writing commands down. They do, just not in blocks. Only <strong>3.5%</strong> of files contain no code of any kind. Commands live inline, inside bullets: <em>"Run npm test before committing."</em></p>
+
+    <h2>What they're about</h2>
+    <p>I sorted every heading into one of nine broad themes, such as "Commands", "Architecture" and "Rules", using keyword rules that I checked by hand against what they actually matched.</p>
+    <figure class="chart">
+      <img src="/research/claude-md-study/fig-themes.png" width="1803" height="1009" loading="lazy" alt="Bar chart titled 'What people write sections about': percent of files with at least one heading on each of nine themes, for all files (n=1126) and files without the /init default (n=904), with 95% confidence intervals.">
+    </figure>
+    <p>The four big ones:</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th scope="col">Theme</th><th scope="col">All files</th><th scope="col">Without the /init template</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Architecture and code layout</th><td>59%</td><td>50%</td></tr>
+          <tr><th scope="row">Commands: build, run, set up</th><td>58%</td><td>49%</td></tr>
+          <tr><th scope="row">Code style and conventions</th><td>48%</td><td>45%</td></tr>
+          <tr><th scope="row">Rules: dos and don'ts</th><td>44%</td><td>47%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Across all files, architecture and commands lead clearly. Part of that lead is the /init template, which writes those two sections by default. <strong>Set the template aside and the four are essentially tied</strong>, and rules are as common as build commands. Workflow (git, pull requests, deploys), a project overview and testing each appear in about a third of files.</p>
+
+    <h2>The projects and their tools</h2>
+    <figure class="chart">
+      <img src="/research/claude-md-study/fig-languages.png" width="1309" height="871" loading="lazy" alt="Bar chart titled 'Primary language of the repo (top 12)': TypeScript 25%, Python 22%, JavaScript 9%, Rust 6%, Go 5%, HTML 4%, then C#, Shell, Swift, C++, Kotlin and PHP at 2% each.">
+    </figure>
+    <p>Most of these files come from web and Python projects. <strong>TypeScript (25%) and Python (22%)</strong> make up almost half the repositories, followed by JavaScript (9%), Rust (6%) and Go (5%).</p>
+    <p><strong>87% of files name at least one tool</strong>, usually two or three. The everyday tools of those projects lead: <strong>git (37%)</strong>, <strong>npm (27%)</strong>, <strong>docker (14%)</strong> and <strong>pytest (12%)</strong>, with linters, test runners and package managers close behind. That fits the language mix: JavaScript and TypeScript tooling on one side, Python tooling on the other.</p>
+    <p>One bar needs a warning. "Claude Code" looks like the second most-named tool (35%), but much of that is the /init template, whose opening sentence names it. In files without the template, the share falls to <strong>19.5%</strong>. Other AI tools appear as well: <strong>MCP</strong> (14%), the protocol for connecting agents to outside tools, and <strong>Codex</strong> (9%).</p>
+    <figure class="chart">
+      <img src="/research/claude-md-study/fig-tools.png" width="1498" height="1102" loading="lazy" alt="Bar chart titled 'Tools named in the files (top 20)': git, Claude Code, npm, docker, MCP, pytest, eslint, Codex, pip, vitest and others, coloured by category.">
+    </figure>
+    <p>A mention isn't the same as use. A file that says "don't use npm" still counts as naming npm.</p>
+
+    <h2>"Don't" beats "do"</h2>
+    <p>This is the finding that surprised me most.</p>
+    <figure class="chart">
+      <img src="/research/claude-md-study/fig-tone.png" width="2048" height="928" loading="lazy" alt="Bar chart titled 'How the files talk to the agent': has a prohibition 74%, has a requirement 61%, softer advice 28%, ALL CAPS 15%, bolded directive 28%, warning emoji 5%, addresses the reader as 'you' 39%, generic agent words 58%, names Claude 27%, names 2+ agent products 10%.">
+    </figure>
+    <p>After removing template text and code, I counted lines containing a <strong>prohibition</strong> (<em>never, don't, do not, must not, should not, avoid</em>) and lines containing a <strong>requirement</strong> (<em>always, must, make sure</em>):</p>
+    <ul>
+      <li><strong>74%</strong> of files contain at least one prohibition.</li>
+      <li><strong>61%</strong> contain at least one requirement.</li>
+      <li>Across all files there are <strong>2.3 prohibitions for every requirement</strong>.</li>
+      <li><strong>58%</strong> of files have more don'ts than dos. Only <strong>15%</strong> lean the other way.</li>
+    </ul>
+    <p>Developers don't just tell the agent what to do. They mostly fence it in. They also raise their voice: <strong>28%</strong> of files put a directive in bold, <strong>15%</strong> use ALL-CAPS words like IMPORTANT or NEVER, and <strong>5%</strong> reach for a warning emoji.</p>
+    <p>Softer advice is rarer. Only 28% of files use "should" at all.</p>
+
+    <h2>What people actually tell the AI</h2>
+    <p>So what are all those "don'ts" about? I took the verb right after each <em>never / don't</em> and each <em>always / must</em>, and counted how many files use it.</p>
+    <figure class="chart">
+      <img src="/research/claude-md-study/fig-verbs.png" width="2048" height="889" loading="lazy" alt="Two bar charts titled 'What people tell the agent: the verb after the directive': after never/don't, add 16%, use 14%, commit 12%, edit 9%, create 7%; after always/must, use 12%, run 6%, stay 6%, include 5%, pass 4%.">
+    </figure>
+    <p>The prohibitions cluster around one worry: <strong>the agent changing things it wasn't asked to change.</strong></p>
+    <ul>
+      <li><strong>Don't add</strong> (16% of files): new dependencies, unrequested comments, attribution lines.</li>
+      <li><strong>Don't use</strong> (14%): particular APIs, commands or syntax. A handful even ban em dashes.</li>
+      <li><strong>Don't commit</strong> (12%): above all secrets and .env files, or straight to the main branch.</li>
+      <li><strong>Don't edit</strong> (9%): generated files, most of all.</li>
+      <li><strong>Don't create</strong> (7%): new folders, scripts or extra files.</li>
+    </ul>
+    <p>A second, smaller group guards against <strong>the agent guessing</strong>: <em>don't invent</em> (5%) and <em>don't assume</em> (4%).</p>
+    <p>The requirements are fewer and more procedural. Always <em>use</em> a given convention (12%), <em>run</em> the formatter or tests (6%), keep things <em>in sync</em> (6%), make sure tests <em>pass</em> before finishing (4%), and <em>follow</em> the project's conventions (4%).</p>
+    <p>Put together, the picture is of developers who have watched an agent do something unwanted (add a package, touch a generated file, commit a secret) and written a rule so it doesn't happen again.</p>
+
+    <h2>One file in five starts from a template</h2>
+    <p><strong>19.7%</strong> of all files, and <strong>34.5%</strong> of CLAUDE.md files, still contain the opening sentence that /init writes: <em>"This file provides guidance to Claude Code…"</em> That's a floor. Anyone who deleted the sentence is not counted.</p>
+    <p>Template-started files have a recognisable shape. They are longer (711 vs 594 words), contain more code, and almost all of them have a commands section (92%) and an architecture section (95%).</p>
+    <p>The hand-written files are where the rules live. They have a rules section <strong>48%</strong> of the time against <strong>30%</strong> for template files, and contain a prohibition <strong>77%</strong> of the time against <strong>56%</strong>. When people write these files themselves, a lot of the effort goes into guardrails.</p>
+
+    <h2>CLAUDE.md and AGENTS.md are nearly the same thing</h2>
+    <p>Once the template is set aside, CLAUDE.md and AGENTS.md texts look alike: similar length (594 vs 525 words), the same handful of sections, and similar rates of rules, testing, workflow, don'ts and dos.</p>
+    <p>The clearest difference is who they name. CLAUDE.md files mention Claude by name in 44% of cases, against 11% for AGENTS.md. About <strong>one file in ten</strong> names two or more AI tools (most often Claude with Codex, Cursor, Copilot or Gemini). That's a sign that some developers now write one set of instructions for whichever agent turns up.</p>
+
+    <h2>A typical file, roughly</h2>
+    <p>To make the averages concrete, here's a <strong>made-up</strong> file shaped like the typical one: the four common topics, more don'ts than dos, mostly bullets, and commands inline. It is not taken from any real repository.</p>
+    <figure class="code-figure">
+      <figcaption class="code-label">CLAUDE.md</figcaption>
+<pre><code># Acme Notes
+
+## Project overview
+A small web app for shared notes. TypeScript front end, Python API.
+
+## Commands
+- Install: `npm install`
+- Dev server: `npm run dev`
+- Tests: `npm test` (run before every commit)
+
+## Architecture
+- `web/` – the front end
+- `api/` – the HTTP API and database access
+- `shared/` – types used by both
+
+## Rules
+- **Never** commit `.env` files or secrets.
+- Don't edit files in `generated/`; they are rebuilt from the schema.
+- Don't add new dependencies without asking.
+- If you're unsure how something works, ask. Don't guess.
+
+## Code style
+- Use the existing lint config; don't reformat unrelated code.
+
+## Workflow
+- Small commits with clear messages.
+- Make sure tests pass before opening a pull request.</code></pre>
+    </figure>
+    <p><em>This shows what is common, not what works best. The study doesn't test which instructions help an agent.</em></p>
+
+    <h2>Caveats</h2>
+    <ul>
+      <li><strong>A snapshot.</strong> Public repositories, English only, collected at a single point in time. These files change quickly.</li>
+      <li><strong>Mostly small repos.</strong> The findings describe typical repositories, not popular ones.</li>
+      <li><strong>Counted, not read.</strong> Themes, tone and instructions are measured with keyword rules. I checked what each rule matches, but a rule is not a reader. A rules section titled "Notes" is missed, and "never" inside a quotation counts.</li>
+      <li><strong>One text per repo.</strong> When a repo has both files with their own content, only CLAUDE.md is analysed.</li>
+      <li><strong>Description, not advice.</strong> Nothing here says which instructions make an agent work better.</li>
+    </ul>
+    <p>The notebooks, figures and every number in this post are in the <a href="https://github.com/TheArnavBatra/claude-md-study" target="_blank" rel="noopener">project repository</a>.</p>
+
+    <h2>Acknowledgements</h2>
+    <p>This research was carried out under the supervision of Prof. Kaiser Pister at the University of Wisconsin–Madison. I'm grateful for his guidance and feedback throughout the project. Any errors are my own.</p>
+  </div>
+
+  <nav class="article-end" aria-label="After the article">
+    <a class="article-end-link" href="/?ask=Tell%20me%20about%20the%20CLAUDE.md%20study#agent">
+      <span class="article-end-label">Questions about the study?</span>
+      <span class="article-end-title">Ask my agent about it</span>
+    </a>
+  </nav>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p class="footer-line">Email is the fastest way to reach me.</p>
+    <ul class="footer-links">
+      <li><a href="mailto:batra7@wisc.edu">batra7@wisc.edu</a></li>
+      <li><a href="https://github.com/TheArnavBatra" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/batraarnav" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="/ArnavBatra_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+    </ul>
+    <p class="footer-end">© <span id="year">2026</span> Arnav Batra</p>
+  </div>
+</footer>
+<script src="/script.js"></script>
+<script>
+  // Shared as a standalone link, the study reads on its own. Only readers who
+  // came here from the homepage see the "Back to Research" links.
+  (function () {
+    var fromSite = false;
+    try { fromSite = document.referrer && new URL(document.referrer).origin === location.origin; } catch (e) {}
+    if (!fromSite) return;
+    document.querySelectorAll(".from-site").forEach(function (el) { el.hidden = false; });
+    document.querySelectorAll(".from-outside").forEach(function (el) { el.hidden = true; });
+  })();
+</script>
+</body>
+</html>
