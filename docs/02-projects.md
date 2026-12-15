@@ -39,7 +39,7 @@ Features shipped (merged to main)
 * Study Buddy corrections: a student types "LIS Exam 2 is just a placeholder"; the AI picks the item, code checks it, and nothing changes until they press Apply. A real-model run passed 16 of 16 cases, including two prompt-injection attempts.
 * Supporter invite codes: the student creates a one-time code, and a parent, advisor or tutor enters it to see what the student chose to share.
 
-Features in progress (not live)
+Features in progress (not merged to main)
 
 * Study Buddy practice quizzes: built locally, not merged. The AI writes questions from a class's Canvas material, and code keeps a question only if its quoted passage is really in that material. Two real-model runs on made-up notes kept 15 of 15 questions. Lecture-slide PDFs aren't read yet.
 
@@ -52,7 +52,7 @@ Key technical decisions and why
 
 Hard problems and how I solved them
 
-* Pairing failed on first install although unit tests passed: Chrome closes the popup while its permission prompt is open. Only a real install showed it.
+* Pairing failed on first install although unit tests passed: Chrome closes the popup while its permission prompt is open. Only a real install showed it, so I now test extension flows on a real install, not just unit tests.
 * Our grades didn't match Canvas because we couldn't see drop rules. I stored Canvas's own course grade, then passed drop rules into the grade engine.
 * 17 empty "did something change?" questions on the live site: the first explanation was wrong. Run traces showed a first sync sent the whole term's announcements, so old posts are now stored as history.
 * Real-model evals caught bugs mock tests missed: an output cap that was too low, and a quiz format the model broke.
@@ -60,7 +60,7 @@ Hard problems and how I solved them
 Team and collaboration
 Four-person team: one teammate did the platform, sign-in, CI and deploy; one the AI pipeline and evaluation; one the screens; I did the Canvas data. Each merge request named one reviewer and added a handoff-log entry. I used Claude Code throughout, and for every fix I checked that the new tests fail on the old code.
 Current status
-Course finished: final submission Dec 8, 2026; class expo Dec 11. My Canvas-data work, demo polish, Study Buddy corrections and invite codes are merged to main. Practice quizzes exist locally only and are not live.
+Course finished: final submission Dec 8, 2026; class expo Dec 11. My Canvas-data work, demo polish, Study Buddy corrections and invite codes are merged to main. Practice quizzes exist locally only and are not merged to main.
 
 ## Swipewatch
 Movie discovery: TMDB + Gemini re-ranking, live on Vercel.

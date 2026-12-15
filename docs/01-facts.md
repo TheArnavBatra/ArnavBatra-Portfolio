@@ -7,6 +7,7 @@
 ## Basics
 - Name: Arnav Batra
 - Site: arnavbatra.com · GitHub: TheArnavBatra · LinkedIn: batraarnav
+- The site has a full write-up page only for the CLAUDE.md study at /research/claude-md-study. Other projects are described on the homepage only.
 - Email (public, ok to share): batra7@wisc.edu
 - Based in: Madison, WI (UW–Madison); from Gurgaon, India
 
