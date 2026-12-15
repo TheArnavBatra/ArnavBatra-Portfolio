@@ -216,7 +216,7 @@ button { font: inherit; color: inherit; }
 .minor .links { margin-top: 8px; }
 
 /* skills */
-.toolkit > div { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
+.toolkit > div { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
 .toolkit > div:first-child { border-top: 0; padding-top: 0; }
 .toolkit dt { font: 400 13px/1.8 var(--mono); color: var(--muted); }
 .toolkit dd { margin: 0; }
