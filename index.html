@@ -165,8 +165,15 @@
           <span class="feature-rank">01</span>
           <div>
             <h3>Runway</h3>
-            <p>An AI study planner. In progress.</p>
-            <ul class="tags"><li>AI</li><li>In progress</li></ul>
+            <p class="role-sub">Four-person CS 639 project at UW–Madison, Fall 2026 · I owned the Canvas data</p>
+            <p>A study planner that reads a student's Canvas courses and works out when to start preparing for each exam and deadline. When something changes in Canvas, like an announcement moving a midterm, an AI agent proposes a new plan, code checks it, and the student can undo it.</p>
+            <ul class="bullets">
+              <li>Built the Chrome extension that reads Canvas through the student's own session, with GET requests only: it never sends cookies or passwords and never writes to Canvas</li>
+              <li>Built pairing with an 8-character code that gives the extension a hashed, revocable device token, and the ingest endpoint that stores each sync in one transaction</li>
+              <li>Wrote change detection in plain code, no AI: moved dates, new grades, new files, and new or edited announcements, compared by a hash of title and body because Canvas has no "edited at" time</li>
+              <li>Built Study Buddy corrections, where the AI proposes a change, code checks it, and nothing changes until the student presses Apply. A real-model run passed 16 of 16 cases, including two prompt-injection attempts</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>Chrome extension</li><li>Gemini</li></ul>
           </div>
         </li>
         <li class="feature">
