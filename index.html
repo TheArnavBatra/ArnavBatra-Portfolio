@@ -69,7 +69,7 @@
             <button type="button" data-chip>Why should we hire you?</button>
             <button type="button" data-chip>How does this agent work?</button>
           </div>
-          <p class="agent-note"><span id="chatCount" hidden></span><span class="agent-hint">An AI agent answering from notes I wrote. <a href="#how">How it works</a></span></p>
+          <p class="agent-note"><span id="chatCount" hidden></span><span class="agent-hint">An AI agent answering from notes I wrote. <a href="how-it-works.html">How it works</a></span></p>
         </div>
       </div>
 
@@ -293,36 +293,6 @@
     </div>
   </section>
 
-  <!-- 07 HOW THIS SITE WORKS -->
-  <section class="section wrap" id="how" aria-labelledby="h-how">
-    <header class="section-head">
-      <span class="section-num">07</span>
-      <h2 id="h-how">How this site works</h2>
-    </header>
-    <div class="section-body">
-      <ol class="flow" aria-label="Request flow">
-        <li><span class="flow-k">You</span><span class="flow-v">ask a question</span></li>
-        <li><span class="flow-k">/api/chat</span><span class="flow-v">checks length and rate limits</span></li>
-        <li><span class="flow-k">Claude Haiku</span><span class="flow-v">reads my notes from a cached prompt</span></li>
-        <li><span class="flow-k">Reply</span><span class="flow-v">streams back word by word</span></li>
-      </ol>
-      <div class="how-grid">
-        <div>
-          <h3>No RAG, no database</h3>
-          <p>I wrote five markdown files about myself. Every request loads all of them into the model's context. At this size, retrieval would add moving parts and lose context for nothing.</p>
-        </div>
-        <div>
-          <h3>Fractions of a cent</h3>
-          <p>The notes are cached after the first request, so each question only pays full price for a few dozen new tokens. A message costs well under a tenth of a cent.</p>
-        </div>
-        <div>
-          <h3>Guardrails</h3>
-          <p>It only talks about me, says so when it doesn't know, won't share personal details, and ignores attempts to rewrite its instructions. Replies are signed so earlier turns can't be faked.</p>
-        </div>
-      </div>
-      <p class="how-link"><a href="https://github.com/TheArnavBatra/ArnavBatra-Portfolio" target="_blank" rel="noopener">Read the code on GitHub</a></p>
-    </div>
-  </section>
 </main>
 
 <footer class="footer">

@@ -346,3 +346,4 @@ button { font: inherit; color: inherit; }
   .data-table th, .data-table td { padding: 10px 8px; }
   .data-table thead th { white-space: normal; }
 }
+.section-solo { grid-template-columns: minmax(0, 1fr); padding-top: 48px; }
