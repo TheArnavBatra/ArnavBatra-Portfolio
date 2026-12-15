@@ -35,20 +35,79 @@
     <p class="page-lede">University of Wisconsin–Madison · B.S. Computer Science, Data Science, and Economics (Mathematical Emphasis)</p>
   </header>
 
-  <!-- TODO(Arnav): we'll write this page together. These six are the courses
-       the homepage listed before; groups and descriptions come next. -->
-  <section class="section wrap" aria-labelledby="h-courses">
+  <section class="section wrap" id="ml" aria-labelledby="h-ml">
     <header class="section-head">
-      <h2 id="h-courses">Courses</h2>
+      <span class="section-num">01</span>
+      <h2 id="h-ml">Machine learning &amp; AI</h2>
     </header>
     <div class="section-body">
       <ul class="courses">
-        <li><span class="code">CS 540</span>Artificial Intelligence</li>
-        <li><span class="code">CS 532</span>Matrix Methods in Machine Learning</li>
-        <li><span class="code">CS 577</span>Algorithms</li>
-        <li><span class="code">CS 564</span>Database Management Systems</li>
-        <li><span class="code">ECON 410</span>Econometrics</li>
-        <li><span class="code">ECON 570</span>Data Analytics for Economics</li>
+        <li><details class="course"><summary><span class="code">CS 540</span><span class="course-name">Artificial Intelligence</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Search, logic and knowledge representation, probabilistic reasoning and machine learning, applied to problems like game playing, language understanding and computer vision.</p></details></li>
+        <li><details class="course"><summary><span class="code">CS 532</span><span class="course-name">Matrix Methods in Machine Learning</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">The linear algebra behind machine learning: least squares and regression, regularization, the singular value decomposition and iterative algorithms, applied to classification, clustering and denoising.</p></details></li>
+        <li><details class="course"><summary><span class="code">CS 639</span><span class="course-name">AI-Assisted Software Development</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">A special-topics course on building software with AI coding assistants.</p></details></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap" id="ds" aria-labelledby="h-ds">
+    <header class="section-head">
+      <span class="section-num">02</span>
+      <h2 id="h-ds">Data science &amp; statistics</h2>
+    </header>
+    <div class="section-body">
+      <ul class="courses">
+        <li><details class="course"><summary><span class="code">STAT 240</span><span class="course-name">Data Science Modeling I</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Reproducible data analysis in R: data wrangling, visualization, probability and statistical inference, taught through hands-on case studies.</p></details></li>
+        <li><details class="course"><summary><span class="code">STAT 340</span><span class="course-name">Data Science Modeling II</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Modeling real data in R: Monte Carlo simulation, hypothesis testing, Bayesian inference, linear and logistic regression, the bootstrap, random forests and cross-validation.</p></details></li>
+        <li><details class="course"><summary><span class="code">CS 320</span><span class="course-name">Data Science Programming II</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Intermediate data science programming in Python: data structures such as graphs for representing datasets, version control and virtual environments for reproducible work, and A/B testing.</p></details></li>
+        <li><details class="course"><summary><span class="code">ECON 570</span><span class="course-name">Data Analytics for Economics</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Taking an economic question from start to finish: framing it, finding the data, analysing it and reporting the findings.</p></details></li>
+        <li><details class="course"><summary><span class="code">ECON 410</span><span class="course-name">Econometrics</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Statistical methods for applied economic research: multiple regression, analysis of variance, econometric estimation and forecasting, with policy applications.</p></details></li>
+        <li><details class="course"><summary><span class="code">ECON 310</span><span class="course-name">Economic Statistics</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Descriptive statistics, estimation and hypothesis testing, applied to economic data.</p></details></li>
+        <li><details class="course"><summary><span class="code">LIS 461</span><span class="course-name">Data Ethics and Policy</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">The ethical, legal and policy questions raised by big data and algorithmic decision-making, worked through with real case studies.</p></details></li>
+        <li><details class="course"><summary><span class="code">ECON 695</span><span class="course-name">Big Data</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Advanced topics in using large datasets to answer economic questions.</p></details></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap" id="cs" aria-labelledby="h-cs">
+    <header class="section-head">
+      <span class="section-num">03</span>
+      <h2 id="h-cs">Computer science</h2>
+    </header>
+    <div class="section-body">
+      <ul class="courses">
+        <li><details class="course"><summary><span class="code">CS 577</span><span class="course-name">Algorithms</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Designing and analysing efficient algorithms: greedy methods, divide and conquer, dynamic programming, reductions and randomization, plus NP-completeness and how to handle hard problems.</p></details></li>
+        <li><details class="course"><summary><span class="code">CS 564</span><span class="course-name">Database Management Systems</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">How database systems are designed and built: relational data models, query processing, file organization, concurrency control and recovery.</p></details></li>
+        <li><details class="course"><summary><span class="code">CS 354</span><span class="course-name">Machine Organization and Programming</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">How computers run programs, taught in C: virtual memory, dynamic memory management, caching, assembly language and the stack, signals and linking.</p></details></li>
+        <li><details class="course"><summary><span class="code">CS 240</span><span class="course-name">Discrete Mathematics</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Logic, sets, relations and functions, proof by induction, recursion, graphs and trees, and asymptotic growth.</p></details></li>
+        <li><details class="course"><summary><span class="code">CS 200–400</span><span class="course-name">Programming I, II and III</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">The three-course programming sequence: from first programs, to object-oriented design with lists, stacks and queues, to balanced search trees, hash tables, graphs and complexity analysis in a larger project.</p></details></li>
+        <li><details class="course"><summary><span class="code">CS 407</span><span class="course-name">Mobile Systems and Applications</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Designing apps and services for mobile devices within tight limits on processing, memory, battery and bandwidth, using touchscreens, cameras, GPS and motion sensors.</p></details></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap" id="math" aria-labelledby="h-math">
+    <header class="section-head">
+      <span class="section-num">04</span>
+      <h2 id="h-math">Mathematics</h2>
+    </header>
+    <div class="section-body">
+      <ul class="courses">
+        <li><details class="course"><summary><span class="code">MATH 340</span><span class="course-name">Linear Algebra</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Matrix algebra, linear systems, vector spaces, rank, determinants, linear transformations, eigenvalues and diagonalization, and orthogonality.</p></details></li>
+        <li><details class="course"><summary><span class="code">MATH 221–234</span><span class="course-name">Calculus I, II and III (multivariable)</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">Differential and integral calculus, series and differential equations, then calculus in several variables: partial derivatives, multiple integrals and vector calculus.</p></details></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap" id="econ" aria-labelledby="h-econ">
+    <header class="section-head">
+      <span class="section-num">05</span>
+      <h2 id="h-econ">Economics</h2>
+    </header>
+    <div class="section-body">
+      <ul class="courses">
+        <li><details class="course"><summary><span class="code">ECON 301</span><span class="course-name">Intermediate Microeconomic Theory</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">How consumers and firms make decisions, and how prices and resources get allocated.</p></details></li>
+        <li><details class="course"><summary><span class="code">ECON 302</span><span class="course-name">Intermediate Macroeconomic Theory</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">What drives national income, saving, consumption and investment, and how they connect to employment, inflation and stabilization policy.</p></details></li>
+        <li><details class="course"><summary><span class="code">ECON 468</span><span class="course-name">Industrial Organization</span><span class="course-toggle" aria-hidden="true"></span></summary><p class="course-desc">How firms compete when markets aren't perfectly competitive: oligopoly, monopolistic competition, product differentiation and industry dynamics.</p></details></li>
       </ul>
     </div>
   </section>

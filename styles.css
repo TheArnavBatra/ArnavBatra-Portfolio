@@ -177,9 +177,26 @@ button { font: inherit; color: inherit; }
 .read-link { margin-top: 14px; font: 500 14px var(--mono); }
 .read-link a { color: var(--red-text); text-decoration: none; }
 .read-link a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.courses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
-.courses li { display: flex; gap: 14px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 15px; }
-.code { flex: none; width: 72px; font: 400 13px/1.7 var(--mono); color: var(--faint); }
+.courses { display: grid; grid-template-columns: 1fr; max-width: 680px; }
+.courses li { display: flex; align-items: baseline; gap: 14px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.code { flex: none; width: 96px; font: 400 13px/1.7 var(--mono); color: var(--faint); white-space: nowrap; }
+.course-name { flex: 1; }
+/* tap a course to read what it covers */
+.courses li:has(.course) { display: block; padding: 0; }
+.course summary { display: flex; align-items: baseline; gap: 14px; padding: 11px 0; cursor: pointer; list-style: none; }
+.course summary::-webkit-details-marker { display: none; }
+.course summary:hover .course-name, .course[open] .course-name { color: var(--text); }
+.course .course-name { color: #d6d6d2; transition: color .15s; }
+.course summary:focus-visible { outline: 2px solid var(--red-text); outline-offset: 2px; }
+.course-toggle { flex: none; position: relative; width: 11px; height: 11px; align-self: center; color: var(--faint); transition: color .15s; }
+.course-toggle::before, .course-toggle::after { content: ""; position: absolute; left: 0; top: 5px; width: 11px; height: 1px; background: currentColor; transition: transform .2s ease; }
+.course-toggle::after { transform: rotate(90deg); }
+.course summary:hover .course-toggle { color: var(--text); }
+.course[open] .course-toggle { color: var(--red-text); }
+.course[open] .course-toggle::after { transform: rotate(0deg); }
+.course-desc { margin: 0 25px 14px 110px; max-width: 58ch; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
+@media (max-width: 720px) { .course-desc { margin-left: 0; margin-right: 0; } }
+@media (prefers-reduced-motion: reduce) { .course-toggle::before, .course-toggle::after, .course .course-name { transition: none; } }
 
 /* projects */
 .featured { counter-reset: none; }
