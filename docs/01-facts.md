@@ -62,13 +62,22 @@
     Python scripts for routine team tasks
 
 ## Skills
-<!-- TODO: your honest list — languages, frameworks, tools, and how strong
-     each actually is. "Comfortable / learning / have touched" beats a wall
-     of logos. -->
+- Languages: Python, R, SQL, TypeScript, JavaScript, Java, Kotlin, C, Stata
+- Statistics: regression, causal inference (IV, RD, diff-in-diff), time
+  series, classification, clustering
+- Data science & ML: pandas, NumPy, scikit-learn, PyTorch, MediaPipe, LLM
+  APIs, RAG
+- Data & BI: Snowflake, PostgreSQL, MySQL, Tableau, Power BI, Excel, Mendix
+- Building: React, React Native, Next.js, FastAPI, Flask, Android, Git, Vercel
 
 ## Awards & other
 - Archery gold medal, Wisconsin Archery Alliance State Championship 2024
 - CITI certified (human-subjects research)
 
 ## Right now (update monthly — this is what people ask about)
-<!-- TODO: what you're building this month -->
+- December 2026: finished the fall semester; senior year, graduating May 2027
+- Building Tone Training at SPAN Lab; its Production mode is in user testing
+- Runway (CS 639) wrapped up: final submission Dec 8, class expo Dec 11
+- Published the CLAUDE.md study (Oct–Nov 2026) as a write-up on this site
+- Built this website's "ask me anything" agent (December 2026)
+- Leading industry and campus outreach for AI Club
