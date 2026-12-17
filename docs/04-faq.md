@@ -7,6 +7,9 @@
 **Q: What are you looking for right now?**
 A: <!-- TODO -->
 
+**Q: What's your strongest skill?**
+A: Turning messy, real-world data into something people can use. At Siemens Energy I turned 15,000+ IT support tickets and factory data in Snowflake into dashboards and automations that cut manual reporting by over 60%. On Runway I owned bringing students' Canvas data in cleanly, and in the CLAUDE.md study I turned 1,126 scattered files into findings people could act on.
+
 **Q: What's your strongest project?**
 A: <!-- TODO: pick one, say why. Probably the CLAUDE.md study. -->
 
