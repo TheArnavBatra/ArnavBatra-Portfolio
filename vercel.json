@@ -3,6 +3,7 @@
     "api/chat.js": { "includeFiles": "docs/**", "maxDuration": 30 }
   },
   "redirects": [
+    { "source": "/research", "destination": "/research/claude-md-study", "permanent": false },
     { "source": "/docs/:path*", "destination": "/", "permanent": false },
     { "source": "/lib/:path*", "destination": "/", "permanent": false },
     { "source": "/scripts/:path*", "destination": "/", "permanent": false }
