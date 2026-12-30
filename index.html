@@ -164,6 +164,19 @@
         <li class="feature">
           <span class="feature-rank">01</span>
           <div>
+            <h3>Interlock</h3>
+            <p>A jigsaw puzzle that two people solve together in the browser, live. Each player sees the other's cursor and moves as they happen, and everyone gets the same new Daily Challenge each day.</p>
+            <ul class="bullets">
+              <li>Built the real-time table: both browsers cut identical pieces from a shared seed, so only positions sync, and one Postgres update decides who gets a piece when both players grab it</li>
+              <li>Built Imagine, which turns a sentence into an AI-made puzzle. The prompt and the finished picture are both checked, and nothing is shown if a check fails</li>
+            </ul>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>Supabase</li><li>Postgres</li><li>Vercel</li><li>Cloudflare Workers AI</li></ul>
+            <p class="links"><a href="https://interlock-coral.vercel.app" target="_blank" rel="noopener">Live</a> <a href="https://github.com/TheArnavBatra/interlock" target="_blank" rel="noopener">Code</a></p>
+          </div>
+        </li>
+        <li class="feature">
+          <span class="feature-rank">02</span>
+          <div>
             <h3>Runway</h3>
             <p>A study planner that reads a student's Canvas courses and works out when to start preparing for each exam and deadline. When something changes in Canvas, like an announcement moving a midterm, an AI agent proposes a new plan, code checks it, and the student can undo it.</p>
             <ul class="bullets">
@@ -174,11 +187,12 @@
           </div>
         </li>
         <li class="feature">
-          <span class="feature-rank">02</span>
+          <span class="feature-rank">03</span>
           <div>
             <h3>Swipewatch</h3>
-            <p>Movie discovery that pulls candidates from TMDB and re-ranks them with Gemini. Live on Vercel.</p>
+            <p>Pick your streaming services, then swipe or describe your mood to find something to watch. A taste model I wrote from scratch learns from each swipe, and Gemini picks only from real movies on your services.</p>
             <ul class="tags"><li>TMDB API</li><li>Gemini</li><li>Vercel</li></ul>
+            <p class="links"><a href="https://swipewatch-six.vercel.app" target="_blank" rel="noopener">Live</a> <a href="https://github.com/TheArnavBatra/swipewatch" target="_blank" rel="noopener">Code</a></p>
           </div>
         </li>
       </ol>
@@ -186,6 +200,12 @@
       <div class="sub">
         <h3 class="sub-title">Also built</h3>
         <ul class="minor">
+          <li>
+            <h4>FridgeLens</h4>
+            <p>Android app that reads expiry dates from food labels and keeps a shared fridge list for roommates. I led the three-person team and built the offline sync and security rules.</p>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Firebase</li><li>ML Kit</li></ul>
+            <p class="links"><a href="https://github.com/TheArnavBatra/FridgeLens" target="_blank" rel="noopener">Code</a></p>
+          </li>
           <li>
             <h4>NutriLens</h4>
             <p>PWA that logs nutrition from a barcode or a photo of the label, read by a vision LLM.</p>
