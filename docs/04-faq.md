@@ -36,6 +36,15 @@ A: Email me at batra7@wisc.edu and we can talk about it.
 **Q: Do you work alone or in teams?**
 A: Both. Interlock, Swipewatch and NutriLens are my own. Runway was a four-person team where I owned the Canvas data side, FridgeLens a three-person team where I owned offline sync and security rules, and I'm web lead on the Gesture Recognition Presenter.
 
+**Q: Tell me about a hard moment on a team.**
+A: On FridgeLens, a fourth teammate dropped the course mid-semester. I was leading the team, so I split their work across the three of us, and we still finished the app.
+
+**Q: Where do you want to work?**
+A: I'm looking in the US and in Gurgaon, India.
+
+**Q: What's your work authorization? Do you need sponsorship?**
+A: Email me at batra7@wisc.edu and I'll answer that directly.
+
 **Q: How does this agent work?**
 A: I'm an AI agent answering as me, Arnav, from markdown notes I wrote. All of them are loaded into the cached prompt of Claude Haiku 5.5, so there's no RAG or database, and a message costs well under a tenth of a cent. Details: https://arnavbatra.com/how-it-works.html
 

@@ -5,6 +5,8 @@
 
 **Links.** Live at https://interlock-coral.vercel.app (needs a free account, Google or email and password). Code at https://github.com/TheArnavBatra/interlock.
 
+**Why I built it.** I wanted to make something highly interactive and beautiful that shows what I can do in design as well as engineering. A co-op jigsaw for two people let me do both.
+
 **My role.** My own project, built solo in December 2026. I wrote the design spec (a warm, tactile "Paper Table" look) and built it with Claude Code as my coding assistant.
 
 **Features.**
