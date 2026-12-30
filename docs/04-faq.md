@@ -39,6 +39,9 @@ A: Both. Interlock, Swipewatch and NutriLens are my own. Runway was a four-perso
 **Q: Tell me about a hard moment on a team.**
 A: On FridgeLens, a fourth teammate dropped the course mid-semester. I was leading the team, so I split their work across the three of us, and we still finished the app.
 
+**Q: What kind of work or team do you want?**
+A: I like building AI products where the model does something useful and code keeps it reliable. I'm happiest on a small team where I can own a feature from design to launch.
+
 **Q: Where do you want to work?**
 A: I'm looking in the US and in Gurgaon, India.
 
