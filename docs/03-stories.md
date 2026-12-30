@@ -19,8 +19,6 @@ These come straight from how I built my projects:
 - **Test with the real thing.** Real-model evals on Runway caught bugs that mocked tests missed, and a real Chrome install caught the pairing bug.
 - **Put the limits where they can't be skipped.** Interlock enforces its AI budget and daily limits in Postgres, so retrying or opening a second tab can't get around them.
 
-## What research pulls me in
-
 ## What Siemens Energy taught me that classes didn't
 
 ## Outside work
@@ -28,5 +26,3 @@ These come straight from how I built my projects:
 - I play intramural soccer at UW–Madison and captain the team, and I grew up playing basketball with friends every evening.
 - I follow football (FC Barcelona is my club), Formula 1 (Max Verstappen and Red Bull) and cricket (the IPL). I went to the US Grand Prix in Austin in 2025 and 2026.
 - In the long run I'd love to build in sports tech, which goes back to those La Liga stats.
-
-## A failure I'm fine talking about

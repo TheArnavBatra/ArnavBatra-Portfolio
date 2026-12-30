@@ -1,8 +1,5 @@
 # Facts
 
- are stripped before the model sees the file, so markers can stay
-     while you review. -->
-
 ## Basics
 - Name: Arnav Batra
 - Senior at the University of Wisconsin–Madison, graduating May 2027
