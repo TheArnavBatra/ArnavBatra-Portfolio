@@ -20,6 +20,7 @@ These come straight from how I built my projects:
 - **Put the limits where they can't be skipped.** Interlock enforces its AI budget and daily limits in Postgres, so retrying or opening a second tab can't get around them.
 
 ## What Siemens Energy taught me that classes didn't
+AI is only as good as what you give it. I turned factory training material into a ~7,500-word knowledge base for a transformer-winding AI agent, then checked it for gaps against the source documents. I learned that a reliable agent depends more on careful, complete source material than on clever prompts.
 
 ## Outside work
 - Sport is a big part of my life. I was on the UW–Madison archery competitive team in my first year and won gold at the Wisconsin Archery Alliance State Championship in La Crosse in Spring 2024. At school in Gurgaon I led the archery team.
